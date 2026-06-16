@@ -1,9 +1,9 @@
 // sw.js — service worker dla Kalornika
-const CACHE = 'kalornik-v22';
+const CACHE = 'kalornik-v23';
 const ASSETS = [
   './',
   './index.html',
-  './src/styles.css?v=15',
+  './src/styles.css?v=16',
   './src/app.js?v=15',
   './src/storage.js?v=15',
   './src/ui.js?v=15',
