@@ -94,14 +94,27 @@ input,select{width:100%;padding:12px;border-radius:12px;border:1px solid var(--b
 }
 
 @media (max-width:560px){
-  .bar{gap:8px}
+  main{padding:14px 10px calc(112px + env(safe-area-inset-bottom))}
+  .grid{gap:12px}
+  .card{padding:12px;border-radius:16px}
+  #summary .row:first-child{margin-bottom:10px}
+  .targets{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+  .target{padding:10px;gap:6px;border-radius:12px}
+  .target .row>span:first-child{font-size:14px;line-height:1.15}
+  .target .progress{height:8px;margin-top:2px}
+  .target .muted{font-size:11px;line-height:1.25}
+  .bar{gap:8px;padding:8px calc(env(safe-area-inset-left) + 10px) 8px calc(env(safe-area-inset-right) + 10px)}
   .bar .btn{padding:9px 10px;font-size:13px}
-  .tabs{grid-template-columns:repeat(2,minmax(0,1fr))}
-  .targets{grid-template-columns:1fr}
-  main.grid>.card:nth-of-type(2)>.row[style*="margin-top:10px"]{display:grid;grid-template-columns:auto 1fr auto;gap:8px}
-  #btnToday{grid-column:1/-1;justify-content:center}
+  .tabs{grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}
+  .tabs .btn{padding:10px 8px;font-size:13px;min-height:42px}
+  main.grid>.card:nth-of-type(2)>.row[style*="margin-top:10px"]{display:grid;grid-template-columns:auto 1fr auto;gap:8px;padding:8px}
+  #activeDate{min-width:0;width:100%;padding:11px}
+  #btnToday{grid-column:1/-1;justify-content:center;padding:11px}
+  #entries{padding-bottom:82px}
   .item{grid-template-columns:1fr;align-items:start}
   .item>.row{justify-content:flex-start}
+  .footerbar{padding:8px 10px calc(8px + env(safe-area-inset-bottom));gap:10px}
+  .footerbar .btn{padding:13px 10px;font-size:14px;border-radius:12px}
 }
 .install-btn{position:fixed;right:16px;bottom:86px;z-index:20}
 .fields .row>div{min-width:110px}
